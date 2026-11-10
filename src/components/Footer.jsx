@@ -40,7 +40,7 @@ export const Contact = () => {
           <div className="flex items-center gap-3">
 
             {/* LinkedIn */}
-            <a href="https://www.linkedin.com/in/fuad-al-maimun-97ba42399/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="p-2.5 rounded-full border border-white/10 bg-white/5 text-gray-400 hover:text-white hover:bg-purple-600/20 hover:border-purple-500/30 transition-all duration-300">
+            <a href="https://www.linkedin.com/in/sagorhowlader1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="p-2.5 rounded-full border border-white/10 bg-white/5 text-gray-400 hover:text-white hover:bg-purple-600/20 hover:border-purple-500/30 transition-all duration-300">
               <FaLinkedin size={17} />
             </a>
 
