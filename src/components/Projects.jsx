@@ -34,6 +34,15 @@ const projects = [
     github: "https://github.com/sagorhowlader1/fitlog-workout-library",
     live: "https://fitlog-workout-library-livid.vercel.app/",
   },
+  {
+    title: "SalonBook",
+    description:
+      "SalonBook is a modern salon appointment booking platform where users can explore services, book appointments, and manage their bookings with ease. Built with a responsive UI and secure authentication.",
+    image: "/images/salonbook.png",
+    technologies: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS"],
+    github: "https://github.com/sagorhowlader1/salonbook-frontend",
+    live: "https://salonbook-frontend.vercel.app/",
+  },
 ];
 
 const Projects = () => {
