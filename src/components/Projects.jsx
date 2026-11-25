@@ -39,9 +39,18 @@ const projects = [
     description:
       "SalonBook is a modern salon appointment booking platform where users can explore services, book appointments, and manage their bookings with ease. Built with a responsive UI and secure authentication.",
     image: "/images/salonbook.png",
-    technologies: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS"],
+    technologies: ["Next.js", "TypeScript", "MongoDB", "Node.js", "Express.js", "Tailwind CSS"],
     github: "https://github.com/sagorhowlader1/salonbook-frontend",
     live: "https://salonbook-frontend.vercel.app/",
+  },
+  {
+    title: "StudioSpace",
+    description:
+      "Developed a full-stack creative space booking platform where users can explore, list, and book studios with secure authentication and booking management.",
+    image: "/images/studiospace.png",
+    technologies: ["Next.js", "TypeScript", "MongoDB", "Node.js", "Express.js", "Tailwind CSS"],
+    github: "https://github.com/sagorhowlader1/studiospace-frontend",
+    live: "https://studiospace-frontend-three.vercel.app/",
   },
 ];
 
