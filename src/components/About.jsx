@@ -29,7 +29,7 @@ const About = () => {
           {/* Image */}
           <div className="flex justify-center">
             <Image
-              src="/images/img2.png"
+              src="/images/black.png"
               alt="About me"
               width={400}
               height={400}
